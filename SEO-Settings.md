@@ -8,7 +8,7 @@ Access Site settings by going to: `Settings` > `SEO Settings`
 
 ## Fields
 
-### Desceription
+### Description
 This is a short description about the site. It should be around 155 characters.
 [See this article for more information](https://yoast.com/meta-descriptions/).
 
